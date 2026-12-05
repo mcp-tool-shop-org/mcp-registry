@@ -20,6 +20,7 @@ jobs:
     name: Trigger Security Review
     runs-on: ubuntu-latest
     if: |
+      github.repository_owner == 'docker' &&
       github.event.pull_request.head.repo.full_name == github.repository &&
       github.event.pull_request.base.ref == 'main'
     permissions:

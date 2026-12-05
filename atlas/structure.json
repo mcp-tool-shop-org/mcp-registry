@@ -69,7 +69,7 @@
           "path": ".github/workflows/security-review-manual.yaml"
         },
         {
-          "hash": "d8b785ba0dc706f3d788931356df3c9dfb73e40518aae0e6f123c95d31037983",
+          "hash": "8e2039dde45d6c773f45122a2374601a5a5095a481f5ec941efd107e46b4ebde",
           "path": ".github/workflows/security-review-trigger.yaml"
         },
         {
@@ -3228,7 +3228,7 @@
   "edges": [],
   "engine": "1.28.0",
   "generatedFrom": {
-    "commit": "8c773729f13f036da8c909be503fe433923a9aa2",
+    "commit": "21fcda057da5b5a58ab8f2d7ff0d1ab82967b276",
     "tracked": 571
   },
   "landings": [
