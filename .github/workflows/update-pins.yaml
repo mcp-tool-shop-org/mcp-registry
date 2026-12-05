@@ -2,7 +2,7 @@ name: Update MCP Server Version Pins
 
 on:
   schedule:
-    - cron: "0 5 * * *"
+    - cron: "0 6 * * 1"
   workflow_dispatch:
     inputs:
       max_new_prs:
@@ -21,6 +21,9 @@ concurrency:
 jobs:
   update-pins:
     runs-on: ubuntu-24.04
+    # Gate the scheduled upstream automation so forks do not run it.
+    if: github.repository_owner == 'docker'
+    timeout-minutes: 60
     steps:
       - name: Create GitHub auth token for mcp-registry-bot from GitHub App
         id: docker-mcp-registry-bot-auth
