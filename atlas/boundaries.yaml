@@ -1,0 +1,42 @@
+summary: ""
+boundaries:
+  - name: .github
+    globs:
+      - .github/**
+    role: config
+  - name: assets
+    globs:
+      - assets/**
+    role: config
+  - name: cmd
+    globs:
+      - cmd/**
+    role: code
+  - name: docs
+    globs:
+      - docs/**
+    role: docs
+  - name: internal
+    globs:
+      - internal/**
+    role: code
+  - name: pkg
+    globs:
+      - pkg/**
+    role: code
+  - name: root
+    globs:
+      - "*"
+    role: config
+  - name: scripts
+    globs:
+      - scripts/**
+    role: code
+  - name: security-reviewer
+    globs:
+      - agents/security-reviewer/**
+    role: code
+  - name: servers
+    globs:
+      - servers/**
+    role: data
